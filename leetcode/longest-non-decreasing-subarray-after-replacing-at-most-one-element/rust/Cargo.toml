@@ -1,0 +1,11 @@
+[package]
+name = "longest-non-decreasing-subarray-after-replacing-at-most-one-element"
+version.workspace = true
+edition.workspace = true
+description = "Longest Non-Decreasing Subarray After Replacing at Most One Element - one-pass DP in O(1) space"
+
+[dependencies]
+
+[[bin]]
+name = "main"
+path = "main.rs"
